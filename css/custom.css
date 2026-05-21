@@ -1,0 +1,214 @@
+/* ========== 小怪物粉色少女心定制样式 ========== */
+
+/* 全局柔和过渡 */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 顶部导航栏 - 半透明毛玻璃 */
+#page-header.nav-fixed #nav,
+#page-header.not-top-img #nav {
+  background: rgba(255, 240, 245, 0.85) !important;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 2px 10px rgba(255, 142, 179, 0.15);
+}
+
+#nav a {
+  color: #ff5e93 !important;
+  font-weight: 500;
+}
+
+#nav a:hover {
+  color: #ff3377 !important;
+  text-shadow: 0 0 6px rgba(255, 142, 179, 0.6);
+}
+
+/* 站点标题 */
+#site-title, #site_social_icons {
+  text-shadow: 2px 2px 8px rgba(255, 142, 179, 0.5);
+}
+
+#site-title {
+  font-family: "ZCOOL KuaiLe", cursive !important;
+  letter-spacing: 2px;
+}
+
+#site-subtitle {
+  color: #fff !important;
+  font-size: 1.2em;
+}
+
+/* 文章卡片 - 圆角阴影 */
+#recent-posts > .recent-post-item,
+.layout > div:first-child:not(.recent-posts),
+#aside-content .card-widget {
+  border-radius: 20px !important;
+  box-shadow: 0 4px 20px rgba(255, 142, 179, 0.15) !important;
+  border: 1px solid rgba(255, 192, 211, 0.3);
+  transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+#recent-posts > .recent-post-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(255, 142, 179, 0.3) !important;
+}
+
+/* 文章封面 */
+.recent-post-item .post_cover img {
+  border-radius: 16px !important;
+}
+
+/* 标题字体 */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "ZCOOL KuaiLe", "LXGW WenKai Screen", sans-serif !important;
+  color: #ff5e93;
+}
+
+/* 文章标题 hover */
+.recent-post-item .recent-post-info .article-title:hover {
+  color: #ff3377 !important;
+}
+
+/* 按钮 */
+.btn-shadow, .btn-beautify {
+  border-radius: 20px !important;
+  background: linear-gradient(135deg, #ffafc5 0%, #ff8eb3 100%) !important;
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(255, 142, 179, 0.4);
+}
+
+/* 分页按钮 */
+#pagination .page-number,
+#pagination .extend {
+  border-radius: 50% !important;
+  margin: 0 6px;
+  transition: all 0.3s ease;
+}
+
+#pagination .page-number.current {
+  background: linear-gradient(135deg, #ff8eb3, #ff5e93) !important;
+  box-shadow: 0 4px 10px rgba(255, 142, 179, 0.5);
+}
+
+/* 侧栏头像 */
+#aside-content .card-info .avatar-img {
+  border: 4px solid #ffd5dc !important;
+  box-shadow: 0 0 0 4px rgba(255, 142, 179, 0.2);
+}
+
+#aside-content .card-info .avatar-img:hover {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-10deg); }
+  75% { transform: rotate(10deg); }
+}
+
+/* 标签云配色 */
+#card-tag-cloud a {
+  color: #ff8eb3 !important;
+}
+
+#card-tag-cloud a:hover {
+  color: #ff3377 !important;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff0f5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #ffafc5, #ff8eb3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(135deg, #ff8eb3, #ff5e93);
+}
+
+/* 选中文本颜色 */
+::selection {
+  background: #ffafc5;
+  color: #fff;
+}
+
+/* 引用块 */
+blockquote {
+  border-left: 4px solid #ff8eb3 !important;
+  background: #fff0f5 !important;
+  border-radius: 0 12px 12px 0 !important;
+  position: relative;
+}
+
+blockquote::before {
+  content: "💖";
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  opacity: 0.5;
+}
+
+/* 链接 */
+#article-container a {
+  color: #ff5e93 !important;
+  border-bottom: 1px dashed #ff8eb3 !important;
+}
+
+#article-container a:hover {
+  color: #ff3377 !important;
+  background: rgba(255, 142, 179, 0.1);
+}
+
+/* 代码块圆角 */
+figure.highlight, pre {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(255, 142, 179, 0.15);
+}
+
+/* inline code */
+code {
+  color: #d63384 !important;
+  background: rgba(255, 192, 203, 0.2) !important;
+  border-radius: 6px !important;
+  padding: 2px 6px !important;
+}
+
+/* 页脚 */
+#footer {
+  background: linear-gradient(135deg, #ffafc5 0%, #ff8eb3 100%) !important;
+}
+
+#footer::before {
+  background: transparent !important;
+}
+
+#footer-wrap, #footer-wrap a {
+  color: #fff !important;
+  text-shadow: 1px 1px 3px rgba(255, 95, 147, 0.4);
+}
+
+/* APlayer 圆角 */
+.aplayer {
+  border-radius: 15px !important;
+  box-shadow: 0 6px 20px rgba(255, 142, 179, 0.3) !important;
+}
+
+/* 樱花层级控制 */
+canvas#sakura {
+  z-index: 5 !important;
+}
+
+/* 移动端适配 */
+@media screen and (max-width: 768px) {
+  #site-title { font-size: 2em !important; }
+  #site-subtitle { font-size: 1em !important; }
+}
